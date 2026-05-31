@@ -1,0 +1,6 @@
+{
+  "name": "Receipt Verifier",
+  "description": "Online verification and scanning of CBE and Telebirr money transfer receipts via QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
